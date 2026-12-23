@@ -33,7 +33,7 @@ The part I enjoy most is starting from zero: understanding the problem with the 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" height="40" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" height="40" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" height="40" />
+  <img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" title="MongoDB" height="40" />
 </p>
 
 **Cloud & DevOps**
