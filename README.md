@@ -13,7 +13,7 @@ The part I enjoy most is starting from zero: understanding the problem with the 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" height="40" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" height="40" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" height="40" />
+  <img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" title="Node.js" height="40" />
 </p>
 
 **Frontend & Mobile**
